@@ -3,25 +3,27 @@ Created: Aug 11, 2020 11:12 AM
 ## Comandos Docker
 
 ```php
-#Docker 
-
-#Subir o container 
+### #Subir o container 
 docker-compose up
+```
 
-#Entrar no container
+```php
+### #Entrar no container
 docker exec -it registrocovid-api_php-fpm_1 bash
+```
 
-#Instalar dependências no docker 
+```php
+### #Instalar dependências no docker 
 composer install
 ```
 
-## Testes unitários
+## Testes unitários phpUnit
 
 ```php
-#Testes Unitários com docker e **phpUnit**
-
 #1. Criar um novo banco de dados no **postBird**, client do postgres
+```
 
+```php
 #2. Nomear o banco "registrocovid_test"
 
 	#2.1 Atualizar o .env adicionando os comandos abaixo igual o env.testing
@@ -31,12 +33,16 @@ composer install
 	DB_DATABASE_TEST=registrocovid_test
 	DB_USERNAME_TEST=postgres
 	DB_PASSWORD_TEST=postgres
+```
 
+```php
 #3. Rodar comando das migrations e seeders no database específico
 #pgsql_test deverá ser criado para realizar testes
 
 php artisan migrate --seed --database=pgsql_test
+```
 
+```php
 #4. Para rodar os testes unitários, utilize um dos dois comandos abaixo
 
 php artisan test
