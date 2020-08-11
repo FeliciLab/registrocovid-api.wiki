@@ -20,13 +20,13 @@ composer install
 ## Testes unitários phpUnit
 
 ```php
-#1. Criar um novo banco de dados no **postBird**, client do postgres
+#1. Criar um novo banco de dados no **postBird**, client do postgres - Nomear o banco "registrocovid_test"
+ 
+[processo manual]
 ```
 
 ```php
-#2. Nomear o banco "registrocovid_test"
-
-	#2.1 Atualizar o .env adicionando os comandos abaixo igual o env.testing
+#2. Atualizar o .env adicionando os comandos abaixo igual o env.testing
 
 	DB_HOST_TEST=db
 	DB_PORT_TEST=5432
