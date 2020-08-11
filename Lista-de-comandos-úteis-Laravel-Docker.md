@@ -2,8 +2,9 @@ Created: Aug 11, 2020 11:12 AM
 
 ## Comandos Docker
 
+### Subir o container 
 ```php
-### #Subir o container 
+
 docker-compose up
 ```
 
