@@ -2,19 +2,18 @@ Created: Aug 11, 2020 11:12 AM
 
 ## Comandos Docker
 
-### Subir o container 
 ```php
-
+# Subir o container 
 docker-compose up
 ```
 
 ```php
-### #Entrar no container
+#Entrar no container
 docker exec -it registrocovid-api_php-fpm_1 bash
 ```
 
 ```php
-### #Instalar dependências no docker 
+#Instalar dependências no docker 
 composer install
 ```
 
