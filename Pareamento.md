@@ -1,4 +1,4 @@
-## O que é Pareamento e por quê é tão importante?
+###  O que é Pareamento e por quê é tão importante?
 
 O conceito básico do pareamento é compartilhar a codificação de uma atividade entre 2 programadores, onde ambos trabalham ao mesmo tempo em um único computador, invertendo periodicamente os papéis de piloto e co-piloto.
 
