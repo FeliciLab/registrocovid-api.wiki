@@ -84,12 +84,18 @@ Criando API Simples
 ```php
 #Criar Model 
 php artisan make:model Models\NomeDoModelo -m
+```
 
+```php
 #Criar Controller 
 php artisan make:controller api\NomeDoController --resource
+```
 
+```php
 #Criar Request 
 php artisan make:request NomeRequest
+```
 
+```php
 #Relacionamento NxN
 ```
