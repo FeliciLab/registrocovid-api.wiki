@@ -1,6 +1,6 @@
 Created: Aug 11, 2020 11:12 AM
 
-Comandos Docker
+## Comandos Docker
 
 ```php
 #Docker 
@@ -15,7 +15,7 @@ docker exec -it registrocovid-api_php-fpm_1 bash
 composer install
 ```
 
-Testes unitários
+## Testes unitários
 
 ```php
 #Testes Unitários com docker e **phpUnit**
@@ -44,7 +44,7 @@ php artisan test
 ./vendor/bin/phpunit
 ```
 
-Comandos para banco de dados
+## Comandos para banco de dados
 
 ```php
 # Roda as migrations
@@ -71,7 +71,7 @@ php artisan db:seed
 php artisan db:seed --class=NomeSeeder
 ```
 
-Resolução de Problemas 
+## Resolução de Problemas 
 
 ```php
 #Problema ao rodar migration fresh —seed executa o comando abaixo e tente novamente
@@ -79,7 +79,7 @@ Resolução de Problemas
 composer dump-autoload
 ```
 
-Criando API Simples 
+## Criando API Simples 
 
 ```php
 #Criar Model 
