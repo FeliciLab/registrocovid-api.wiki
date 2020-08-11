@@ -1,4 +1,3 @@
-# Lista de comandos úteis Laravel/Docker
 Created: Aug 11, 2020 11:12 AM
 
 Comandos Docker
