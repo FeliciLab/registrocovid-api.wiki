@@ -49,16 +49,24 @@ Comandos para banco de dados
 ```php
 # Roda as migrations
 php artisan migrate
+```
+
+```php
 # Deleta as tabelas do banco, roda as migrations e roda os seeds
 php artisan migrate:fresh --seed
+```
 
+```php
 # Cria seeder
 php artisan make:seeder NomeSeeder
 
-#adiciona o seeder criado na classe DatabaseSeeder.php (manual, sem comando)
+# [Processo manual] adicione o seeder criado na classe DatabaseSeeder.php (manual, sem comando)
+```
 
+```php
 # Roda os seeds
 php artisan db:seed
+
 # Roda um seed específico
 php artisan db:seed --class=NomeSeeder
 ```
@@ -75,12 +83,13 @@ Criando API Simples
 
 ```php
 #Criar Model 
+php artisan make:model Models\NomeDoModelo -m
 
 #Criar Controller 
-
-#Criar Rota
+php artisan make:controller api\NomeDoController --resource
 
 #Criar Request 
+php artisan make:request NomeRequest
 
 #Relacionamento NxN
 ```
