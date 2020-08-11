@@ -1,0 +1,87 @@
+# Lista de comandos úteis Laravel/Docker
+Created: Aug 11, 2020 11:12 AM
+
+Comandos Docker
+
+```php
+#Docker 
+
+#Subir o container 
+docker-compose up
+
+#Entrar no container
+docker exec -it registrocovid-api_php-fpm_1 bash
+
+#Instalar dependências no docker 
+composer install
+```
+
+Testes unitários
+
+```php
+#Testes Unitários com docker e **phpUnit**
+
+#1. Criar um novo banco de dados no **postBird**, client do postgres
+
+#2. Nomear o banco "registrocovid_test"
+
+	#2.1 Atualizar o .env adicionando os comandos abaixo igual o env.testing
+
+	DB_HOST_TEST=db
+	DB_PORT_TEST=5432
+	DB_DATABASE_TEST=registrocovid_test
+	DB_USERNAME_TEST=postgres
+	DB_PASSWORD_TEST=postgres
+
+#3. Rodar comando das migrations e seeders no database específico
+#pgsql_test deverá ser criado para realizar testes
+
+php artisan migrate --seed --database=pgsql_test
+
+#4. Para rodar os testes unitários, utilize um dos dois comandos abaixo
+
+php artisan test
+#ou
+./vendor/bin/phpunit
+```
+
+Comandos para banco de dados
+
+```php
+# Roda as migrations
+php artisan migrate
+# Deleta as tabelas do banco, roda as migrations e roda os seeds
+php artisan migrate:fresh --seed
+
+# Cria seeder
+php artisan make:seeder NomeSeeder
+
+#adiciona o seeder criado na classe DatabaseSeeder.php (manual, sem comando)
+
+# Roda os seeds
+php artisan db:seed
+# Roda um seed específico
+php artisan db:seed --class=NomeSeeder
+```
+
+Resolução de Problemas 
+
+```php
+#Problema ao rodar migration fresh —seed executa o comando abaixo e tente novamente
+
+composer dump-autoload
+```
+
+Criando API Simples 
+
+```php
+#Criar Model 
+
+#Criar Controller 
+
+#Criar Rota
+
+#Criar Request 
+
+#Relacionamento NxN
+```
