@@ -50,6 +50,11 @@ php artisan test
 ./vendor/bin/phpunit
 ```
 
+```php
+#[Extra] Rodar teste swagger
+php artisan l5:generate
+```
+
 ## Comandos para banco de dados
 
 ```php
@@ -106,7 +111,3 @@ php artisan make:request NomeRequest
 #Relacionamento NxN
 ```
 
-```php
-#Rodar teste swagger
-php artisan l5:generate
-```
