@@ -105,3 +105,8 @@ php artisan make:request NomeRequest
 ```php
 #Relacionamento NxN
 ```
+
+```php
+#Rodar teste swagger
+php artisan l5:generate
+```
