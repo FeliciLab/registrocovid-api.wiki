@@ -55,6 +55,16 @@ php artisan test
 php artisan l5:generate
 ```
 
+```php
+#[Extra] Verificar se style do código está ok
+composer run php-cs:check
+```
+
+```php
+#[Extra] Corrigir style do código
+composer run php-cs:fix
+```
+
 ## Comandos para banco de dados
 
 ```php
