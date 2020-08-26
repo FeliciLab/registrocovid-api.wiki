@@ -98,6 +98,11 @@ php artisan db:seed --class=NomeSeeder
 #Problema ao rodar migration fresh —seed executa o comando abaixo e tente novamente
 
 composer dump-autoload
+
+#Comando para resolver problema com o jwt
+
+php artisan jwt:secret
+
 ```
 
 ## Criando API Simples 
