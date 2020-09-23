@@ -39,7 +39,7 @@ composer install
 #3. Rodar comando das migrations e seeders no database específico
 #pgsql_test deverá ser criado para realizar testes
 
-php artisan migrate --seed --database=pgsql_test
+php artisan migrate:fresh --seed --database=pgsql_test
 ```
 
 ```php
